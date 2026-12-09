@@ -1,0 +1,10 @@
+{
+  "versionCode": 38,
+  "versionName": "2.25",
+  "apkUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/download/v2.25/MyFirstWords.apk",
+  "releaseUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/tag/v2.25",
+  "sha256": "fedcf5cc2fb32387ea030dc994044f3539c72b6c266b9085cdaf32cd8dc8dca4",
+  "sizeBytes": 47790515,
+  "minSdk": 26,
+  "publishedAt": "2026-12-09"
+}
