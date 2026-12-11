@@ -1,10 +1,10 @@
 {
-  "versionCode": 66,
-  "versionName": "2.53",
-  "apkUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/download/v2.53/MyFirstWords-2.53.apk",
-  "releaseUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/tag/v2.53",
-  "sha256": "db34b8e7b596d613f2d4e8f52b8212ef25835284a84e4aa4f304f8ba0324b944",
-  "sizeBytes": 68689927,
+  "versionCode": 67,
+  "versionName": "2.54",
+  "apkUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/download/v2.54/MyFirstWords-2.54.apk",
+  "releaseUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/tag/v2.54",
+  "sha256": "c7c7e053bb6630b89dc3df6b338064e2a2a6ad29ced95acd7b2b484208969cb9",
+  "sizeBytes": 68702215,
   "minSdk": 26,
   "publishedAt": "2026-12-11"
 }
