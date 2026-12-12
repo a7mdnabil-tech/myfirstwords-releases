@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/download/v1.1.6/BabyLearn-1.1.6.apk",
-  "releaseUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/tag/v1.1.6",
-  "sha256": "ff5d2111102f4ee0ccb520662a55ec9796fdd2c39cd5344299dd82bba27540b8",
-  "sizeBytes": 80941063,
-  "minSupportedVersionCode": 1,
+  "versionCode": 9,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/download/v1.1.7/BabyLearn-1.1.7.apk",
+  "releaseUrl": "https://github.com/a7mdnabil-tech/myfirstwords-releases/releases/tag/v1.1.7",
+  "sha256": "e361b7a768721c9fcaa28b808f60fe47374e2dd0d2b26a6e98df0872aa4eb802",
+  "sizeBytes": 83619847,
+  "minSupportedVersionCode": 2,
   "minSdk": 26,
   "publishedAt": "2026-12-12"
 }
